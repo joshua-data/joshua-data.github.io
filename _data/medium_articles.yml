@@ -2,6 +2,14 @@
 # This file contains external Medium blog articles to be displayed on the Blog page
 
 # 2026
+- title: "Bringing BI into the Blast Radius: Lessons from Speaking at the Toronto dbt Meetup"
+  date: "2026-11-27"
+  url: "https://joshua-data.medium.com/bringing-bi-into-the-blast-radius-dbt-charts-055599d5a7c3"
+  tags:
+    - career-reflections
+    - data-viz-bi
+  language: en
+
 - title: "One Metric, One Definition: A Warehouse-Native Semantic Layer for P&L Consistency"
   date: "2026-08-24"
   url: "https://joshua-data.medium.com/one-metric-one-definition-5c720bdd17ab"
