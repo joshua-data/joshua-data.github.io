@@ -2,6 +2,13 @@
 # This file contains external Medium blog articles to be displayed on the Blog page
 
 # 2026
+- title: "Taking the Uncertainty Along: My 2026 in Review & 2027 Resolutions"
+  date: "2026-12-07"
+  url: "https://joshua-data.medium.com/life-taking-the-uncertainty-along-my-2026-in-review-2027-resolutions-d97409e40298"
+  tags:
+    - career-reflections
+  language: en
+
 - title: "Bringing BI into the Blast Radius: Lessons from Speaking at the Toronto dbt Meetup"
   date: "2026-11-27"
   url: "https://joshua-data.medium.com/bringing-bi-into-the-blast-radius-dbt-charts-055599d5a7c3"
